@@ -1,6 +1,2 @@
-Desenvolver um sistema denominado “VôLembrar” para auxiliar no gerenciamento familiar do cuidado com idosos, por meio de uma agenda compartilhada que facilite a organização das tarefas diárias. O sistema deverá notificar os familiares responsáveis sobre suas atribuições, promovendo uma melhor coordenação dos cuidados e evitando que rotinas importantes sejam esquecidas, sem interferir nas atividades cotidianas de cada membro da família.
-
-***
-
 Desenvolver um sistema denominado “VôLembrar”, que tem como objetivo auxiliar familiar no gerenciamento e organização de tarefas diarias ligadas ao cuidado de idosos, permitindo que os responsaveis acompanhem, por meio de uma agenda compartilhada, e sistema de notificações, todas as atualizações referente aos cuidados diario, evitando assim que rotinas importantes sejam esquecidas, e não alterem as atividades cotidianas de cada membro da familia.
 Visando assim facilitar a comunicação e divisão de responsabilidade entre familiares, e garantindo sempre o bem-estar do idoso e de todos ao seu redor.
