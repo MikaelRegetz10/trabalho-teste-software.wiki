@@ -8,8 +8,6 @@
 
 * **Classificação:** Funcional
 
-* **Referência:** HdU01, RN02
-
 * **Critério de Aceitação (Gherkin):**
 
      **Dado** que o usuário está na tela de "Nova Tarefa"
@@ -26,8 +24,6 @@
 
 * **Classificação:** Funcional
 
-* **Referência:** HdU02
-
 * **Critério de Aceitação (Gherkin):**
 
      **Dado** que existe uma tarefa de "Dar remédio de pressão" agendada para as 14:00 atribuída ao usuário João
@@ -43,8 +39,6 @@
 * **Descrição:** O sistema deve possuir um botão para alterar o status da tarefa de "Pendente" para "Concluída", registrando a data e hora da ação.
 
 * **Classificação:** Funcional
-
-* **Referência:** HdU03, RN03
 
 * **Critério de Aceitação (Gherkin):**
 
@@ -82,8 +76,6 @@
 
 * **Classificação:** Não funcional (Segurança)
 
-* **Referência:** RN01 (Privacidade Familiar)
-
 * **Critério de Aceitação (Gherkin):**
 
      **Dado** que o sistema armazena o histórico de saúde e tarefas do idoso no banco de dados
@@ -101,8 +93,6 @@
 * **Descrição:** A interface do aplicativo (seja ela construída com tecnologias web ou frameworks mobile) deve ser intuitiva, apresentar alto contraste e possuir botões grandes. Isso é necessário para acomodar familiares de diferentes idades e níveis de familiaridade com tecnologia, incluindo o próprio idoso, caso ele interaja com o sistema.
 
 * **Classificação:** Não funcional (Usabilidade)
-
-* **Referência:** HdU03 (Marcar tarefa como concluída)
 
 * **Critério de Aceitação (Gherkin):**
 
