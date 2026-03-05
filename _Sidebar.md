@@ -2,9 +2,9 @@
 
 - Página 1: Home
 - Página 2: Objetivo Geral
-- Página 1: Objetivo específico
-- Página 1: Home
-- Página 1: Home
-- Página 1: Home
+- Página 3: Objetivo específico
+- Página 4: Regras de negócio (premissas ou restrições)
+- Página 5: Histórias de usuário
+- Página 6: Home
 
 
