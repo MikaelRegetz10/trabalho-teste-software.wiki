@@ -5,6 +5,6 @@
 - Página 3: Objetivo específico
 - Página 4: Regras de negócio (premissas ou restrições)
 - Página 5: Histórias de usuário
-- Página 6: Home
+- Página 6: Requisitos Funcionais e Não Funcionais
 
 
