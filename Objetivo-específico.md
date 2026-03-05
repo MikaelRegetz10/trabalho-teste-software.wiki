@@ -1,9 +1,11 @@
-# O VôLembrar 
+Objetivos específicos:
 
-* Permitir o cadastro de idosos no sistema, contendo informações básicas necessarias para identificação e acompanhamento.
-* Permitir o cadastro de familiares ou responsaveis que participarão do cuidado do idoso.
-* Possibilitar a criação e o gerenciamento de tarefas relacionadas ao cuidado do idoso, como administração de medicamentos, consultas médicas e atividades diárias.
-* Permitir que os familiares visualizem e acompanhem as tarefas cadastradas.
-* Enviar notificações para lembrar os responsaveis sobre tarefas pendentes ou horários importantes.
-* Permitir marcar tarefas como concluídas, registrando o histórico de cuidados realizados.
-* Facilitar a organização das responsabilidades entre os familiares envolvidos no cuidado do idoso.
+* Desenvolver uma agenda compartilhada que permita aos familiares registrar e visualizar as tarefas relacionadas ao cuidado do idoso.
+
+* Permitir a atribuição de responsabilidades entre os membros da família para a realização das atividades diárias.
+
+* Implementar um sistema de notificações para lembrar os responsáveis sobre suas tarefas e compromissos.
+
+* Facilitar a comunicação e a organização entre os familiares envolvidos no cuidado do idoso.
+
+* Garantir que as tarefas sejam distribuídas de forma organizada, evitando sobrecarga e interferência nas atividades pessoais dos familiares.
