@@ -1,0 +1,1 @@
+Desenvolver um sistema de agenda compartilhada que facilite a gestão das tarefas diárias e o cuidado de idosos, notificando os familiares responsáveis sobre suas atribuições e garantindo que nenhuma rotina seja esquecida.
