@@ -1,3 +1,6 @@
+##Problema
+
+
 ## Objetivo geral: 
 
 Desenvolver um sistema denominado “VôLembrar”, que tem como objetivo auxiliar familiar no gerenciamento e organização de tarefas diarias ligadas ao cuidado de idosos, permitindo que os responsaveis acompanhem, por meio de uma agenda compartilhada, e sistema de notificações, todas as atualizações referente aos cuidados diario, evitando assim que rotinas importantes sejam esquecidas, e não alterem as atividades cotidianas de cada membro da familia.
