@@ -13,6 +13,8 @@
 - CT-PE-11 Atualização em Tempo Real Válida
 - CT-PE-12 Atualização Não Sincronizada
 
+https://github.com/MikaelRegetz10/trabalho-teste-software/wiki/Parti%C3%A7%C3%A3o-de-Equival%C3%AAncia
+
 ## Análise de Valor de Borda
 
 - CT-VB-01 Nome do Idoso com 1 caractere
