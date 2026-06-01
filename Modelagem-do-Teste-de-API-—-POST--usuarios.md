@@ -1,5 +1,4 @@
-# ALUNO 1 — Lucas Oliveira Teles
-# Sistema VôLembrar
+
 # Testes: POST /usuarios (cadastro) e POST /login
 # + 2 testes de UI: Tela de Cadastro e Tela de Login
 
