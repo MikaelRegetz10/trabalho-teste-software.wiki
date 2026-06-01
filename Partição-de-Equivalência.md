@@ -1,4 +1,4 @@
-# Partição de Equivalência — Casos de Teste
+# Casos de Teste
 
 ---
 
