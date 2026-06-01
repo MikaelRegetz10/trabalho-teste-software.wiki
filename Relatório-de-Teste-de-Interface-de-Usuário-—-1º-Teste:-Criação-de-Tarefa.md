@@ -10,7 +10,7 @@
 | **Navegador**         | Google Chrome (headless)                       |
 | **Data de Execução**  | 01/06/2026                                     |
 | **Executor**          | Equipe do projeto                              |
-| **Ambiente**          | Local — `http://localhost:3001`                |
+| **Ambiente**          | Local — `http://localhost:3000`                |
 
 ---
 
