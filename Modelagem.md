@@ -13,6 +13,7 @@
 - CT-PE-11 Atualização em Tempo Real Válida
 - CT-PE-12 Atualização Não Sincronizada
 
+link da página:
 https://github.com/MikaelRegetz10/trabalho-teste-software/wiki/Parti%C3%A7%C3%A3o-de-Equival%C3%AAncia
 
 ## Análise de Valor de Borda
@@ -30,6 +31,7 @@ https://github.com/MikaelRegetz10/trabalho-teste-software/wiki/Parti%C3%A7%C3%A3
 - CT-VB-11 Histórico vazio
 - CT-VB-12 Histórico no limite máximo
 
+link da página:
 https://github.com/MikaelRegetz10/trabalho-teste-software/wiki/An%C3%A1lise-de-Valor-de-Borda
 
 ## Tabela de Decisão
@@ -47,4 +49,7 @@ https://github.com/MikaelRegetz10/trabalho-teste-software/wiki/An%C3%A1lise-de-V
 - CT-TD-11 Remoção de Familiar
 - CT-TD-12 Consulta de Histórico
 
-Link das páginas filhas:
+link da página:
+https://github.com/MikaelRegetz10/trabalho-teste-software/wiki/Tabela-de-Decis%C3%A3o
+
+
