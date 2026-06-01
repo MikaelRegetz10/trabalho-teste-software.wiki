@@ -104,10 +104,3 @@ Todos os 5 casos do segundo teste de interface foram executados com sucesso. Os 
 
 O segundo teste de interface executou **5 de 5 casos com sucesso (100%)**. Não foram identificados defeitos de interface neste ciclo de testes. O fluxo de atualização de status está funcional e o comportamento dos estados da tarefa na interface está consistente com os requisitos da modelagem.
 
----
-
-## Referências
-
-- Scripts de automação: [`tests_ui_volembrar.robot`](../blob/main/tests_ui_volembrar.robot)
-- Modelagem do teste: [Modelagem do Teste de Interface de Usuário](./Modelagem-Teste-UI)
-- Relatório do 1º teste de UI: [Relatório Teste UI 01](./Relatorio-Teste-UI-01)
