@@ -30,6 +30,8 @@ https://github.com/MikaelRegetz10/trabalho-teste-software/wiki/Parti%C3%A7%C3%A3
 - CT-VB-11 Histórico vazio
 - CT-VB-12 Histórico no limite máximo
 
+https://github.com/MikaelRegetz10/trabalho-teste-software/wiki/An%C3%A1lise-de-Valor-de-Borda
+
 ## Tabela de Decisão
 
 - CT-TD-01 Permissão de Edição de Tarefa
