@@ -134,11 +134,3 @@ CT-UI-03 Criar Tarefa Com Campos Válidos
     Verificar Mensagem De Sucesso
     Verificar Tarefa Na Lista    Dar remédio de pressão
 ```
-
----
-
-## Referências
-
-- Scripts de automação: ver página [Scripts Robot Framework](./Scripts-Robot-Framework)
-- Relatório do 1º teste: [Relatório Teste UI 01](./Relatorio-Teste-UI-01)
-- Relatório do 2º teste: [Relatório Teste UI 02](./Relatorio-Teste-UI-02)
